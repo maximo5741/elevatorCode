@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.elevatorcode.watch.app-mergeDebugResources-15:/layout/activity_main.xml",
+        "source": "com.elevatorcode.watch.app-main-18:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.elevatorcode.watch.app-mergeDebugResources-15:/layout/activity_settings.xml",
+        "source": "com.elevatorcode.watch.app-main-18:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "com.elevatorcode.watch.app-mergeDebugResources-15:/layout/activity_voice.xml",
+        "source": "com.elevatorcode.watch.app-main-18:/layout/activity_voice.xml"
+    }
+]

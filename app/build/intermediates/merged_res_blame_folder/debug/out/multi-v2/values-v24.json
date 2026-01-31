@@ -1,0 +1,38 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.elevatorcode.watch.app-mergeDebugResources-14:/values-v24/values-v24.xml",
+            "map": [
+                {
+                    "source": "/Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/res/values-v24/values-v24.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "14",
+                        "endColumns": "12",
+                        "endOffsets": "929"
+                    },
+                    "to": {
+                        "startLines": "4",
+                        "startColumns": "4",
+                        "startOffsets": "347",
+                        "endLines": "16",
+                        "endColumns": "12",
+                        "endOffsets": "1221"
+                    }
+                },
+                {
+                    "source": "/Users/maximodelvalle/.gradle/caches/transforms-3/e8c5734ee6f6e4ef718b18828e721261/transformed/appcompat-1.2.0/res/values-v24/values-v24.xml",
+                    "from": {
+                        "startLines": "2,3",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,212",
+                        "endColumns": "156,134",
+                        "endOffsets": "207,342"
+                    }
+                }
+            ]
+        }
+    ]
+}

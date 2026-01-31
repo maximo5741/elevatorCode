@@ -1,0 +1,25 @@
+R_DEF: Internal format may change without notice
+local
+color ic_launcher_background
+drawable ic_launcher_foreground
+id clearButton
+id codeLabelTextView
+id codeTextView
+id dateTextView
+id fetchButton
+id formatHintTextView
+id importButton
+id importEditText
+id orDividerTextView
+id rootView
+id settingsScrollView
+id statusTextView
+id titleTextView
+id urlEditText
+id urlHintTextView
+id urlLabelTextView
+layout activity_main
+layout activity_settings
+mipmap ic_launcher
+string app_name
+xml network_security_config

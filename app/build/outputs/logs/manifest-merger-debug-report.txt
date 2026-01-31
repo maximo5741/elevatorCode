@@ -1,0 +1,234 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:2:1-41:12
+INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:2:1-41:12
+MERGED from [androidx.databinding:viewbinding:8.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a44b360e83d1ad41fc3f945e22289499/transformed/viewbinding-8.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear:wear:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.wear:wear-ongoing:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ee4fa5912499e3d8b95c2bc494399ea8/transformed/wear-ongoing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/maximodelvalle/.gradle/caches/transforms-3/3eeddbcd45be047ed2d7b1d8d4679b39/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/e8c5734ee6f6e4ef718b18828e721261/transformed/appcompat-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/2b4d5def8929b9be72508ea3a3cdab7c/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.fragment:fragment:1.2.4] /Users/maximodelvalle/.gradle/caches/transforms-3/a3064b55f7e452e731716eb5e1fa51a4/transformed/fragment-1.2.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/1abb012a1173aa0a1d3eff2c46c9aba8/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/99db397702e8a7487d0acf0eb0aa3d05/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/88a7e4b8b75067d6534d035aed49bdba/transformed/appcompat-resources-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/7dc824a555e3e3675e3488f1a63da1d4/transformed/drawerlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a49572c2232a66896cc05a347af388f0/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/48a153a700b78e91284b2dca9fa78d0a/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/0e21b8b143a9eca812fc37f7cee0557f/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/045c2cbcb0365f71e1dd829fb6ce17d8/transformed/activity-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ef75778674586b9b7c56110b80ffc4d3/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a9a76cc0cfbcbcfd575f535bd74a595b/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/18d74710349e1d99f9ac70fc484e40ec/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/8c4b600f3391ec82b73fe8da1a79a36d/transformed/core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear:wear-input:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/e6a1b515a7d1d336079c7c4bccd9ea95/transformed/wear-input-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/bf276fbfacd3d9eef4dbe3237c8390d6/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/maximodelvalle/.gradle/caches/transforms-3/b30aa84d8b8b25b6b4292b6f2ffc7dee/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/maximodelvalle/.gradle/caches/transforms-3/93a030528cee287bd3c372bd0198e42f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/0ddf7841bdd4ce3ede357638c6461279/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/08340183b491e2a3553f1992fe040624/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ec50865d636a9223ff9c2d5aae57c08d/transformed/lifecycle-viewmodel-savedstate-2.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ebfcb1da3c966ad5fb5c662bc0d7765b/transformed/lifecycle-viewmodel-2.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/666eb814dc547c4855fefe44a5be6a70/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/f02a090ffcfa787760f499f8a43c7a77/transformed/lifecycle-livedata-core-2.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/f5c0f844996419a20f1f10563c708c15/transformed/core-runtime-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/12be0e3f8a4cfd1e7acf7c0a04f32643/transformed/savedstate-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/da53eed3863c5a922440250db13866a7/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/60ae92939ed20d4a70a881414bcbb19b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4664026ac74549512c726b1440c5241c/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.type.watch
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:5:5-64
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:5:19-61
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:7:5-68
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:7:22-65
+uses-permission#android.permission.VIBRATE
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:8:5-66
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:8:22-63
+uses-permission#android.permission.INTERNET
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:9:5-67
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:9:22-64
+application
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:11:5-39:19
+INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:11:5-39:19
+MERGED from [androidx.wear:wear:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.wear:wear:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/maximodelvalle/.gradle/caches/transforms-3/3eeddbcd45be047ed2d7b1d8d4679b39/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/maximodelvalle/.gradle/caches/transforms-3/3eeddbcd45be047ed2d7b1d8d4679b39/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/maximodelvalle/.gradle/caches/transforms-3/93a030528cee287bd3c372bd0198e42f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/maximodelvalle/.gradle/caches/transforms-3/93a030528cee287bd3c372bd0198e42f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:15:9-35
+	android:label
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:14:9-41
+	tools:targetApi
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:18:9-29
+	android:icon
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:13:9-43
+	android:allowBackup
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:12:9-35
+	android:theme
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:16:9-59
+	android:networkSecurityConfig
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:17:9-69
+activity#com.elevatorcode.watch.MainActivity
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:20:9-28:20
+	android:exported
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:22:13-36
+	android:theme
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:23:13-63
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:21:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:24:13-27:29
+action#android.intent.action.MAIN
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:25:17-69
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:25:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:26:17-77
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:26:27-74
+activity#com.elevatorcode.watch.SettingsActivity
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:30:9-33:66
+	android:exported
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:32:13-37
+	android:theme
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:33:13-63
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:31:13-45
+activity#com.elevatorcode.watch.VoiceActivity
+ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:35:9-38:66
+	android:exported
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:37:13-37
+	android:theme
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:38:13-63
+	android:name
+		ADDED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml:36:13-42
+uses-sdk
+INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml
+INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a44b360e83d1ad41fc3f945e22289499/transformed/viewbinding-8.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a44b360e83d1ad41fc3f945e22289499/transformed/viewbinding-8.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear:wear:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.wear:wear:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.wear:wear-ongoing:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ee4fa5912499e3d8b95c2bc494399ea8/transformed/wear-ongoing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.wear:wear-ongoing:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ee4fa5912499e3d8b95c2bc494399ea8/transformed/wear-ongoing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/maximodelvalle/.gradle/caches/transforms-3/3eeddbcd45be047ed2d7b1d8d4679b39/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/maximodelvalle/.gradle/caches/transforms-3/3eeddbcd45be047ed2d7b1d8d4679b39/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/e8c5734ee6f6e4ef718b18828e721261/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/e8c5734ee6f6e4ef718b18828e721261/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/2b4d5def8929b9be72508ea3a3cdab7c/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/2b4d5def8929b9be72508ea3a3cdab7c/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.fragment:fragment:1.2.4] /Users/maximodelvalle/.gradle/caches/transforms-3/a3064b55f7e452e731716eb5e1fa51a4/transformed/fragment-1.2.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.2.4] /Users/maximodelvalle/.gradle/caches/transforms-3/a3064b55f7e452e731716eb5e1fa51a4/transformed/fragment-1.2.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/1abb012a1173aa0a1d3eff2c46c9aba8/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/1abb012a1173aa0a1d3eff2c46c9aba8/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/99db397702e8a7487d0acf0eb0aa3d05/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/99db397702e8a7487d0acf0eb0aa3d05/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/88a7e4b8b75067d6534d035aed49bdba/transformed/appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/88a7e4b8b75067d6534d035aed49bdba/transformed/appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/7dc824a555e3e3675e3488f1a63da1d4/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/7dc824a555e3e3675e3488f1a63da1d4/transformed/drawerlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a49572c2232a66896cc05a347af388f0/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a49572c2232a66896cc05a347af388f0/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/48a153a700b78e91284b2dca9fa78d0a/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/48a153a700b78e91284b2dca9fa78d0a/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/0e21b8b143a9eca812fc37f7cee0557f/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/0e21b8b143a9eca812fc37f7cee0557f/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/045c2cbcb0365f71e1dd829fb6ce17d8/transformed/activity-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/045c2cbcb0365f71e1dd829fb6ce17d8/transformed/activity-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ef75778674586b9b7c56110b80ffc4d3/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ef75778674586b9b7c56110b80ffc4d3/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a9a76cc0cfbcbcfd575f535bd74a595b/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/a9a76cc0cfbcbcfd575f535bd74a595b/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/18d74710349e1d99f9ac70fc484e40ec/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/18d74710349e1d99f9ac70fc484e40ec/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/8c4b600f3391ec82b73fe8da1a79a36d/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/8c4b600f3391ec82b73fe8da1a79a36d/transformed/core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear:wear-input:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/e6a1b515a7d1d336079c7c4bccd9ea95/transformed/wear-input-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear:wear-input:1.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/e6a1b515a7d1d336079c7c4bccd9ea95/transformed/wear-input-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/bf276fbfacd3d9eef4dbe3237c8390d6/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/bf276fbfacd3d9eef4dbe3237c8390d6/transformed/annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/maximodelvalle/.gradle/caches/transforms-3/b30aa84d8b8b25b6b4292b6f2ffc7dee/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/maximodelvalle/.gradle/caches/transforms-3/b30aa84d8b8b25b6b4292b6f2ffc7dee/transformed/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/maximodelvalle/.gradle/caches/transforms-3/93a030528cee287bd3c372bd0198e42f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/maximodelvalle/.gradle/caches/transforms-3/93a030528cee287bd3c372bd0198e42f/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/0ddf7841bdd4ce3ede357638c6461279/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/0ddf7841bdd4ce3ede357638c6461279/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/08340183b491e2a3553f1992fe040624/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/08340183b491e2a3553f1992fe040624/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ec50865d636a9223ff9c2d5aae57c08d/transformed/lifecycle-viewmodel-savedstate-2.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ec50865d636a9223ff9c2d5aae57c08d/transformed/lifecycle-viewmodel-savedstate-2.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ebfcb1da3c966ad5fb5c662bc0d7765b/transformed/lifecycle-viewmodel-2.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/ebfcb1da3c966ad5fb5c662bc0d7765b/transformed/lifecycle-viewmodel-2.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/666eb814dc547c4855fefe44a5be6a70/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/666eb814dc547c4855fefe44a5be6a70/transformed/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/f02a090ffcfa787760f499f8a43c7a77/transformed/lifecycle-livedata-core-2.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.2.0] /Users/maximodelvalle/.gradle/caches/transforms-3/f02a090ffcfa787760f499f8a43c7a77/transformed/lifecycle-livedata-core-2.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/f5c0f844996419a20f1f10563c708c15/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/maximodelvalle/.gradle/caches/transforms-3/f5c0f844996419a20f1f10563c708c15/transformed/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/12be0e3f8a4cfd1e7acf7c0a04f32643/transformed/savedstate-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/12be0e3f8a4cfd1e7acf7c0a04f32643/transformed/savedstate-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/da53eed3863c5a922440250db13866a7/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/da53eed3863c5a922440250db13866a7/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/60ae92939ed20d4a70a881414bcbb19b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/60ae92939ed20d4a70a881414bcbb19b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4664026ac74549512c726b1440c5241c/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4664026ac74549512c726b1440c5241c/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/maximodelvalle/Development/androidWatch/app/src/main/AndroidManifest.xml
+uses-library#com.google.android.wearable
+ADDED from [androidx.wear:wear:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.wear:wear:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.wear:wear:1.3.0] /Users/maximodelvalle/.gradle/caches/transforms-3/4d7ce67ac57ac1a171ff8bcac0b609f2/transformed/wear-1.3.0/AndroidManifest.xml:24:13-55
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.elevatorcode.watch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.elevatorcode.watch.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /Users/maximodelvalle/.gradle/caches/transforms-3/9643920afc401bf92410edb017e2095b/transformed/core-1.12.0/AndroidManifest.xml:26:22-94

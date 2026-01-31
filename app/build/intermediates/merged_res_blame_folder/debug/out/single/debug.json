@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-merged_res-16:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-main-18:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-merged_res-16:/xml_network_security_config.xml.flat",
+        "source": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-main-18:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-merged_res-16:/layout_activity_main.xml.flat",
+        "source": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-main-18:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-merged_res-16:/layout_activity_settings.xml.flat",
+        "source": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-main-18:/layout/activity_settings.xml"
+    },
+    {
+        "merged": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-merged_res-16:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-main-18:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-merged_res-16:/layout_activity_voice.xml.flat",
+        "source": "/Users/maximodelvalle/.gradle/daemon/8.2/com.elevatorcode.watch.app-main-18:/layout/activity_voice.xml"
+    }
+]
